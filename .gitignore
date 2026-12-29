@@ -1,0 +1,37 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+.cxx/
+captures/
+*.apk
+*.aab
+*.apks
+*.idsig
+output-metadata.json
+
+# Local machine settings
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing keys and secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+secrets.properties
+.env
+google-services.json
+
+# Personal data: app lists, device dumps, logs
+/AppCull/
+*.log
+*.csv
+*.txt

@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.appcull.app'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'com.appcull.app'
+        minSdk 30
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildTypes {
+        // Personal sideload build: signed with this PC's Android debug key (~/.android/debug.keystore).
+        release { minifyEnabled false; signingConfig signingConfigs.debug }
+    }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
